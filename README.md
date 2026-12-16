@@ -31,7 +31,7 @@ How it finds a trade, how it controls risk, how it talks to the broker or exchan
 
 | # | Bot | Market | What it does | Code | Video |
 |---|-----|--------|--------------|------|-------|
-| 1 | _first bot coming soon_ | | | | |
+| 003 | TradingView → MT5 EA · AI template | Any (MT5) | Turns any TradingView strategy into an MT5 Expert Advisor with one AI prompt | [Repo](https://github.com/quantandcandles/tradingview-to-mt5-ai-template) | coming soon |
 
 ---
 

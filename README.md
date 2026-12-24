@@ -31,6 +31,7 @@ How it finds a trade, how it controls risk, how it talks to the broker or exchan
 
 | # | Bot | Market | What it does | Code | Video |
 |---|-----|--------|--------------|------|-------|
+| 004 | NFP Gold News Bot | Gold (XAUUSD) · MT5 | Trades the US jobs report (NFP): a buy stop and a sell stop around the price, breakeven, trailing stop, closes at day end | [Repo](https://github.com/quantandcandles/nfp-gold-news-bot) | Coming soon |
 | 003 | TradingView → MT5 EA · AI template | Any (MT5) | Turns any TradingView strategy into an MT5 Expert Advisor with one AI prompt | [Repo](https://github.com/quantandcandles/tradingview-to-mt5-ai-template) | [▶️ Watch](https://youtu.be/CIZ0SuxXHHY) |
 
 ---
